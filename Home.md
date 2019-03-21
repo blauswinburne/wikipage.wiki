@@ -1,7 +1,7 @@
 
 Welcome to the wikipage wiki!
 
-![Hello Kitty](https://seeklogo.com/images/H/Hello_Kitty-logo-CD765E4F74-seeklogo.com.png))
+![Hello Kitty](https://seeklogo.com/images/H/Hello_Kitty-logo-CD765E4F74-seeklogo.com.png)
 
 
 ![gopr0933](https://user-images.githubusercontent.com/16658069/45687387-40f87480-bb81-11e8-87f4-89eff185fff7.JPG)
