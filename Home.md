@@ -1,6 +1,10 @@
-![swinburne logo](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjTgIzSxZLhAhWMuY8KHZcQCqoQjRx6BAgBEAU&url=http%3A%2F%2Funcyclopedia.wikia.com%2Fwiki%2FFile%3ALogo-Swinburne.jpg&psig=AOvVaw2AS_eHw10CK0OLg54pLthF&ust=1553233987264229)
+
+
 
 Welcome to the wikipage wiki!
+
+
+![](https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Hello_kitty_character_portrait.png/200px-Hello_kitty_character_portrait.png)
 
 ![Hello Kitty](https://seeklogo.com/images/H/Hello_Kitty-logo-CD765E4F74-seeklogo.com.png)
 
