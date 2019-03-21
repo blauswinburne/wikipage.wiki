@@ -8,6 +8,4 @@ Go Pro
 
 
 Issac Newton
-![](https://github.com/blauswinburne/wikipage/issues/4#issuecomment-475079218)
-
-[Isaac Newton](https://github.com/blauswinburne/wikipage/issues/4#issuecomment-475079218)
+![Cart](https://user-images.githubusercontent.com/16658069/54727708-319bc780-4bb4-11e9-8e70-f51aef5ad783.jpg)
