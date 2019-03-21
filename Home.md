@@ -9,3 +9,5 @@ Go Pro
 
 Issac Newton
 ![](https://github.com/blauswinburne/wikipage/issues/4#issuecomment-475079218)
+
+[Isaac Newton](https://github.com/blauswinburne/wikipage/issues/4#issuecomment-475079218)
