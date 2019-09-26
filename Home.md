@@ -2,7 +2,8 @@ This is my university
 
 ![](https://user-images.githubusercontent.com/16658069/54739566-90ccfc80-4bf3-11e9-9b36-e594fdf3cc54.jpg)
 ![](https://user-images.githubusercontent.com/16658069/54739565-90ccfc80-4bf3-11e9-8d63-d69ea3eb5ee6.jpg)
-[https://user-images.githubusercontent.com/16658069/54735574-ef897a80-4be1-11e9-9b87-b772175c786a.jpg](https://user-images.githubusercontent.com/16658069/54735574-ef897a80-4be1-11e9-9b87-b772175c786a.jpg)
+![](https://user-images.githubusercontent.com/16658069/54735574-ef897a80-4be1-11e9-9b87-b772175c786a.jpg)
+
 Welcome to our Battleship wiki!
 
 Name of our team is:
