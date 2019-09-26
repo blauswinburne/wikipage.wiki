@@ -1,5 +1,3 @@
-![](https://user-images.githubusercontent.com/16658069/65669822-ceb14e80-e076-11e9-8dcf-676e7b8760ed.png)
-
 # Welcome to our Battleship Game Design Documents!
 ![](https://user-images.githubusercontent.com/16658069/54739566-90ccfc80-4bf3-11e9-9b36-e594fdf3cc54.jpg)
 
