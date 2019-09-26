@@ -1,12 +1,18 @@
-This is my university
-
+# Welcome to our Battleship Game Design Documents!
 ![](https://user-images.githubusercontent.com/16658069/54739566-90ccfc80-4bf3-11e9-9b36-e594fdf3cc54.jpg)
 
-Welcome to our Battleship wiki!
-
-Name of our team is:
-
+## 1. Our team name is:
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Hello_kitty_character_portrait.png/200px-Hello_kitty_character_portrait.png) 
 
-We love sports:
-![gopr0933](https://user-images.githubusercontent.com/16658069/45687387-40f87480-bb81-11e8-87f4-89eff185fff7.JPG) 
+## Our team members are:
+![](https://user-images.githubusercontent.com/16658069/45687387-40f87480-bb81-11e8-87f4-89eff185fff7.JPG) 
+
+## 2. What is a Battleship game? What is the targeted platform, visual style and audio style we plan to adopt?
+
+## 3. Graphical User Interfaces (possible screens) 
+
+## 4. Description of each GUI listed in (3)
+
+## 5. How to play a digital battleship game? (rules or mechanics)
+
+## 6. Resources we need to prepare for battleship game  (images, sounds)
