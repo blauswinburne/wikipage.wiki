@@ -11,9 +11,6 @@ Name of our team is:
 
 ![Hello Kitty](https://seeklogo.com/images/H/Hello_Kitty-logo-CD765E4F74-seeklogo.com.png)
 
-
+We love sports:
 ![gopr0933](https://user-images.githubusercontent.com/16658069/45687387-40f87480-bb81-11e8-87f4-89eff185fff7.JPG)
-
-
-
 ![Cart](https://user-images.githubusercontent.com/16658069/54727708-319bc780-4bb4-11e9-8e70-f51aef5ad783.jpg)
