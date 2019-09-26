@@ -16,3 +16,5 @@
 ## 5. How to play a digital battleship game? (rules or mechanics)
 
 ## 6. Resources we need to prepare for battleship game  (images, sounds)
+
+![](https://user-images.githubusercontent.com/16658069/65662351-b0435700-e066-11e9-9686-f89c976a6166.png)
