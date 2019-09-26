@@ -1,11 +1,12 @@
 This is my university
+
 ![](https://user-images.githubusercontent.com/16658069/54739566-90ccfc80-4bf3-11e9-9b36-e594fdf3cc54.jpg)
 ![](https://user-images.githubusercontent.com/16658069/54739565-90ccfc80-4bf3-11e9-8d63-d69ea3eb5ee6.jpg)
 
-
-Welcome to the wikipage wiki!
+Welcome to our Battleship wiki!
 
 Name of our team is:
+
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Hello_kitty_character_portrait.png/200px-Hello_kitty_character_portrait.png)
 
 ![Hello Kitty](https://seeklogo.com/images/H/Hello_Kitty-logo-CD765E4F74-seeklogo.com.png)
