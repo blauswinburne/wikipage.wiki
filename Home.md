@@ -5,7 +5,7 @@
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Hello_kitty_character_portrait.png/200px-Hello_kitty_character_portrait.png) 
 
 ## Our team members are:
-![](https://user-images.githubusercontent.com/16658069/45687387-40f87480-bb81-11e8-87f4-89eff185fff7.JPG) 
+![](https://user-images.githubusercontent.com/16658069/65659489-635b8280-e05e-11e9-9a05-d1a4bf1db624.jpg) 
 
 ## 2. What is a Battleship game? What is the targeted platform, visual style and audio style we plan to adopt?
 
